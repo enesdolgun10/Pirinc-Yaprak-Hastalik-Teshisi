@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Veri seti (boyutu nedeniyle depoda tutulmuyor, bkz. README)
+Rice Leaf Disease/
+test_gorselleri/
+data/
+splits/thumbs.npy
+
+# Yarım kalan çalıştırmanın günlükleri
+metrics/_yarim_kalan_calisma/
+
+# Kişisel bilgi içeren ya da yalnızca ders için hazırlanan belgeler
+*.docx
+Sunum_Hazirlik_Ozeti.pdf
+proje_dokuman.pdf
+proje_plani.md
+
+# Yerel ayarlar
+.env
+Thumbs.db
+desktop.ini

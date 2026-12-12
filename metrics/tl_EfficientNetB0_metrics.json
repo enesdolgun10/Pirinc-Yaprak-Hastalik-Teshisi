@@ -1,0 +1,22 @@
+{
+  "model": "tl_EfficientNetB0",
+  "params": 4054695,
+  "input_size": 224,
+  "train_accuracy": 0.9968284947548183,
+  "val_accuracy": 0.9706422018348624,
+  "val_loss": 0.10182508081197739,
+  "test_accuracy": 0.9130434782608695,
+  "inference_ms_per_image": 1.4849514324472557,
+  "accuracy": 0.9130434782608695,
+  "balanced_accuracy": 0.9077616279069768,
+  "mcc": 0.8829111585977006,
+  "precision_macro": 0.9224561677175306,
+  "recall_macro": 0.9077616279069768,
+  "f1_macro": 0.9108076854652197,
+  "precision_weighted": 0.9154746634785474,
+  "recall_weighted": 0.9130434782608695,
+  "f1_weighted": 0.9102030318868573,
+  "roc_auc_macro_ovr": 0.9699196011924602,
+  "epochs_trained": 30,
+  "train_time_sec": 1646.4888179302216
+}

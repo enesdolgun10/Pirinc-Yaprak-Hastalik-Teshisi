@@ -1,0 +1,22 @@
+{
+  "model": "cnn_baseline",
+  "params": 1208548,
+  "input_size": 128,
+  "train_accuracy": 0.9736521102707978,
+  "val_accuracy": 0.908256880733945,
+  "val_loss": 0.36148738861083984,
+  "test_accuracy": 0.8889751552795031,
+  "inference_ms_per_image": 0.5313233929391233,
+  "accuracy": 0.8889751552795031,
+  "balanced_accuracy": 0.8889930555555555,
+  "mcc": 0.8549518655438754,
+  "precision_macro": 0.9032218492555145,
+  "recall_macro": 0.8889930555555555,
+  "f1_macro": 0.8845448378332347,
+  "precision_weighted": 0.9035257088104605,
+  "recall_weighted": 0.8889751552795031,
+  "f1_weighted": 0.8853166523535675,
+  "roc_auc_macro_ovr": 0.9657203220629564,
+  "epochs_trained": 19,
+  "train_time_sec": 532.4085128307343
+}

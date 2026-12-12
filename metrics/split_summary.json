@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "train": {
+      "Bacterialblight": 1008,
+      "Blast": 990,
+      "Brownspot": 1120,
+      "Tungro": 981,
+      "TOPLAM": 4099
+    },
+    "val": {
+      "Bacterialblight": 126,
+      "Blast": 162,
+      "Brownspot": 136,
+      "Tungro": 121,
+      "TOPLAM": 545
+    },
+    "test": {
+      "Bacterialblight": 450,
+      "Blast": 288,
+      "Brownspot": 344,
+      "Tungro": 206,
+      "TOPLAM": 1288
+    }
+  },
+  "ratios_percent": {
+    "train": {
+      "Bacterialblight": 63.6,
+      "Blast": 68.8,
+      "Brownspot": 70.0,
+      "Tungro": 75.0,
+      "TOPLAM": 69.1
+    },
+    "val": {
+      "Bacterialblight": 8.0,
+      "Blast": 11.2,
+      "Brownspot": 8.5,
+      "Tungro": 9.3,
+      "TOPLAM": 9.2
+    },
+    "test": {
+      "Bacterialblight": 28.4,
+      "Blast": 20.0,
+      "Brownspot": 21.5,
+      "Tungro": 15.7,
+      "TOPLAM": 21.7
+    }
+  },
+  "common_groups": {
+    "train∩val": 0,
+    "train∩test": 0,
+    "val∩test": 0
+  },
+  "test_train_max_corr": 0.9465735554695129,
+  "corr_threshold": 0.95,
+  "seed": 42
+}

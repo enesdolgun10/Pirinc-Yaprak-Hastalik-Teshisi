@@ -1,0 +1,6 @@
+{
+  "model": "tl_MobileNetV2",
+  "input_size": 224,
+  "val_accuracy": 0.9761467889908257,
+  "test_accuracy": 0.8812111801242236
+}

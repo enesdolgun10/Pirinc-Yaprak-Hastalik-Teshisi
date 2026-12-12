@@ -1,0 +1,10 @@
+                 precision    recall  f1-score   support
+
+Bacterialblight     0.9577    0.9067    0.9315       450
+          Blast     0.9590    0.6493    0.7743       288
+      Brownspot     0.7765    1.0000    0.8742       344
+         Tungro     0.9196    1.0000    0.9581       206
+
+       accuracy                         0.8890      1288
+      macro avg     0.9032    0.8890    0.8845      1288
+   weighted avg     0.9035    0.8890    0.8853      1288

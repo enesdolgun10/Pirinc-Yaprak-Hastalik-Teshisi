@@ -1,0 +1,22 @@
+{
+  "model": "tl_DenseNet121",
+  "params": 7041604,
+  "input_size": 224,
+  "train_accuracy": 0.991461332032203,
+  "val_accuracy": 0.9174311926605505,
+  "val_loss": 0.200727641582489,
+  "test_accuracy": 0.906055900621118,
+  "inference_ms_per_image": 3.249745006146638,
+  "accuracy": 0.906055900621118,
+  "balanced_accuracy": 0.9017425710594316,
+  "mcc": 0.8731641155509514,
+  "precision_macro": 0.9116057133520582,
+  "recall_macro": 0.9017425710594316,
+  "f1_macro": 0.903082719625969,
+  "precision_weighted": 0.906487932561415,
+  "recall_weighted": 0.906055900621118,
+  "f1_weighted": 0.9028765113233359,
+  "roc_auc_macro_ovr": 0.9673865261969574,
+  "epochs_trained": 30,
+  "train_time_sec": 1738.0655357837677
+}

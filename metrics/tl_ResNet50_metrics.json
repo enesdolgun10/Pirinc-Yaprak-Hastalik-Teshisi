@@ -1,0 +1,22 @@
+{
+  "model": "tl_ResNet50",
+  "params": 23595908,
+  "input_size": 224,
+  "train_accuracy": 0.9973164186386924,
+  "val_accuracy": 0.9045871559633027,
+  "val_loss": 0.2175268679857254,
+  "test_accuracy": 0.9029503105590062,
+  "inference_ms_per_image": 3.247788418894229,
+  "accuracy": 0.9029503105590062,
+  "balanced_accuracy": 0.8975040374677002,
+  "mcc": 0.8694752341458358,
+  "precision_macro": 0.9095641888408068,
+  "recall_macro": 0.8975040374677002,
+  "f1_macro": 0.8987684256764751,
+  "precision_weighted": 0.9039992565870357,
+  "recall_weighted": 0.9029503105590062,
+  "f1_weighted": 0.8989776699414048,
+  "roc_auc_macro_ovr": 0.9739371020911526,
+  "epochs_trained": 16,
+  "train_time_sec": 905.1804542541504
+}

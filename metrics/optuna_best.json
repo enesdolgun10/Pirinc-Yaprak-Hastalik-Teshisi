@@ -1,0 +1,14 @@
+{
+  "best_val_accuracy": 0.9192660450935364,
+  "best_params": {
+    "lr": 0.0003823475224675188,
+    "optimizer": "adam",
+    "dropout": 0.30000000000000004,
+    "filters": 32,
+    "kernel_size": 5,
+    "dense_units": 128,
+    "weight_decay": 1.3492834268013232e-05,
+    "n_blocks": 4,
+    "batch_size": 16
+  }
+}
