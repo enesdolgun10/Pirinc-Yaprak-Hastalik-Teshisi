@@ -106,8 +106,8 @@ Veri seti (Rice Leaf Disease, yaklaşık 210 MB) depoda yer almıyor. Eğitimi t
 
 > Bu bir eğitim projesidir. Kesin teşhis için bir ziraat uzmanına danışın.
 
-## Hazırlayanlar
+## Hazırlayan
 
-Enes Dolgun · Enes Turan · Arda Yiğit
+Enes Dolgun 
 
 YAZ20411 Derin Öğrenme dersi dönem projesi, Kırklareli Üniversitesi
